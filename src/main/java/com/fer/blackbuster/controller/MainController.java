@@ -7,6 +7,7 @@ import com.fer.blackbuster.model.Cliente;
 import com.fer.blackbuster.model.Pelicula;
 import com.fer.blackbuster.model.Videojuego;
 import com.fer.blackbuster.repository.CatalogoRepository;
+import com.fer.blackbuster.repository.CatalogoRepositoryImpl;
 import javafx.beans.property.SimpleObjectProperty;
 import javafx.beans.property.SimpleStringProperty;
 import javafx.collections.FXCollections;
@@ -21,13 +22,19 @@ import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.stage.Modality;
+import javafx.stage.Stage;
+
 import java.util.Locale;
 import java.io.IOException;
 
 
 public class MainController {
 
-        private final CatalogoRepository repository = new CatalogoRepository();
+        private final CatalogoRepository repository = new CatalogoRepositoryImpl(new CatalogoDAOImpl());
 
         private static final Locale LOCALE_CL = Locale.forLanguageTag("es-CL");
 
@@ -97,7 +104,7 @@ public class MainController {
 
             try {
                 if (enEdicion == null) {
-                    repository.insertar(item);
+                    repository.guardar(item);
                     cargarTabla();
                     limpiarFormulario();
                     mostrarExito(describir(item) + " registrado correctamente.");
@@ -329,4 +336,4 @@ public class MainController {
             lblMensaje.setText(mensaje);
         }
     }
-}
+
