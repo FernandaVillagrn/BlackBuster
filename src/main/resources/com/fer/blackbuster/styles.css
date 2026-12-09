@@ -1,0 +1,228 @@
+/* Fondo general morado-rosa neón */
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #3A1053, #6E155C 55%, #8F1D5E);
+    -fx-background-image: url("vhs-patron.png");
+    -fx-background-repeat: repeat;
+    -fx-background-size: 240px 210px;
+    -fx-background-position: top left;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: #FFF6FC;
+}
+
+/* Etiquetas y subtítulos */
+.label {
+    -fx-text-fill: #FFF6FC;
+}
+
+.titulo-principal {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFDF7;
+    -fx-background-color: linear-gradient(to right, #C81D77, #FF2E93);
+    -fx-padding: 9 16 9 16;
+    -fx-background-radius: 8;
+    -fx-border-color: #00F5D4;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+}
+
+.subtitulo-seccion {
+    -fx-font-weight: bold;
+    -fx-text-fill: #FF85D0;
+}
+
+/* Campos de texto y ComboBox */
+.text-field, .combo-box {
+    -fx-background-color: #240B36;
+    -fx-border-color: #FF4EC4;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #D8A4E8;
+    -fx-padding: 5 8 5 8;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #00F5D4;
+    -fx-border-width: 2;
+    -fx-background-color: #320E4A;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #240B36;
+    -fx-text-fill: #FFFFFF;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #240B36;
+    -fx-border-color: #FF2E93;
+    -fx-border-width: 1.5;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #FF2E93;
+    -fx-text-fill: #FFFFFF;
+}
+
+.check-box {
+    -fx-text-fill: #FFF6FC;
+}
+
+.check-box .box {
+    -fx-background-color: #240B36;
+    -fx-border-color: #FF4EC4;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 4;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #00F5D4;
+    -fx-border-color: #00F5D4;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #160824;
+}
+
+/* Botones secundarios (amarillo neón) */
+.button {
+    -fx-background-color: #FFE600;
+    -fx-text-fill: #160824;
+    -fx-font-weight: bold;
+    -fx-border-color: #FF2E93;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #FFF04D;
+    -fx-border-color: #00F5D4;
+}
+
+/* Botón principal (Registrar / Guardar cambios) en cian neón */
+#btnRegistrar {
+    -fx-background-color: #00F5D4;
+    -fx-text-fill: #160824;
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 1.5;
+}
+
+#btnRegistrar:hover {
+    -fx-background-color: #5CFFE8;
+}
+
+/* Botón eliminar en fucsia neón */
+.boton-eliminar {
+    -fx-background-color: #FF1E6E;
+    -fx-border-color: #FFE600;
+    -fx-border-width: 1.5;
+    -fx-text-fill: #FFFFFF;
+}
+
+.boton-eliminar:hover {
+    -fx-background-color: #FF4D8D;
+}
+
+/* Separadores */
+.separator .line {
+    -fx-border-color: #FF4EC4;
+    -fx-border-width: 1.2;
+}
+
+/* Tabla neón */
+.table-view {
+    -fx-background-color: #1F0930;
+    -fx-border-color: #FF2E93;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to right, #8A156B, #C81D77);
+    -fx-background-radius: 6 6 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #FF66C4 transparent transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #FFE600;
+    -fx-font-weight: bold;
+}
+
+.table-cell {
+    -fx-text-fill: #FFF6FC;
+}
+
+.table-row-cell {
+    -fx-background-color: #1F0930;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #2C0D45;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #FF2E93;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+
+/* Pastilla oscura semitransparente para que el texto nunca se pierda sobre los casetes */
+.label {
+    -fx-text-fill: #FFFDF7;
+}
+
+.titulo-principal {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFE600;
+    -fx-background-color: rgba(24, 6, 38, 0.88);
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 8;
+    -fx-border-color: #00F5D4;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+}
+
+.subtitulo-seccion {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00F5D4;
+    -fx-background-color: rgba(24, 6, 38, 0.82);
+    -fx-padding: 4 8 4 8;
+    -fx-background-radius: 6;
+    -fx-border-color: rgba(255, 46, 147, 0.75);
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+}
+
+/* Etiquetas de campos con fondo oscuro suave para alta legibilidad */
+.etiqueta-campo {
+    -fx-text-fill: #FFFDF7;
+    -fx-font-weight: bold;
+    -fx-background-color: rgba(24, 6, 38, 0.78);
+    -fx-padding: 3 7 3 7;
+    -fx-background-radius: 5;
+}
+
+.check-box {
+    -fx-text-fill: #FFFDF7;
+    -fx-font-weight: bold;
+    -fx-background-color: rgba(24, 6, 38, 0.78);
+    -fx-padding: 3 7 3 7;
+    -fx-background-radius: 5;
+}
